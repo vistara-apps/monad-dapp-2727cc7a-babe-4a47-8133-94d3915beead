@@ -5,6 +5,7 @@ import { Github, Twitter, Globe, Share2, Award, TrendingUp, Eye, ExternalLink } 
 import { ShareModal } from './ShareModal';
 import { ProjectCard } from './ProjectCard';
 import { AchievementBadge } from './AchievementBadge';
+import { AnalyticsCard } from './AnalyticsCard';
 
 interface BuilderProfileProps {
   address: string;
@@ -148,6 +149,9 @@ export function BuilderProfile({ address }: BuilderProfileProps) {
           </div>
         </div>
       </div>
+
+      {/* Analytics Dashboard */}
+      <AnalyticsCard address={address} />
 
       {/* Achievements */}
       <div className="bg-gray-900 rounded-lg p-8 shadow-xl border border-purple-500 border-opacity-20">
